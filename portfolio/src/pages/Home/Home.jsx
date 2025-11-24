@@ -90,7 +90,7 @@ if (scaleImageRef.current) {
       {/* Hero Section with Video Background */}
       <section className="hero" ref={heroRef}>
         <div className="video-background">
-          <video autoPlay muted loop playsInline>
+          <video autoPlay muted loop playsInline preload="auto">
             <source src="/videos/Untitled video - Made with Clipchamp.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
